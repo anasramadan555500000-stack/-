@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مؤسسة العودة للحياة | لعلاج الطب النفسي والإدمان</title>
+    <meta name="description" content="مؤسسة العودة للحياة لعلاج الإدمان والتأهيل النفسي الخاضعة لإشراف طبي متكامل. خدمة 24 ساعة، سرية مطلقة، ونسب شفاء عالمية بأحدث البرامج الطبية.">
+    <meta name="keywords" content="علاج الادمان, تأهيل نفسي, علامات الادمان, الوقاية من الانتكاسة, الدعم الاسري, العودة للحياة, مصحة نفسية مصر">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brandDark: '#1e3a8a',  
+                        brandLight: '#3b82f6', 
+                        brandAccent: '#10b981',
+                        brandBg: '#f8fafc'     
+                    }
+                }
+            }
+        }
+    </script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="Elbob.css">
+</head>
+<body class="font-['Cairo'] bg-brandBg text-slate-800 overflow-x-hidden">
+
+    <nav class="fixed top-0 left-0 right-0 bg-white/90 backdrop-blur-md shadow-sm z-50 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="#home" class="text-xl sm:text-2xl font-bold text-brandDark tracking-wider flex items-center gap-2">
+                        <i class="fa-solid font-black text-brandAccent fa-shield-heart animate-pulse"></i>
+                        <span>العودة <span class="text-brandLight">للحياة</span></span>
+                    </a>
+                </div>
+                <div class="hidden md:flex space-x-reverse space-x-6">
+                    <a href="#home" class="nav-link text-brandDark font-semibold hover:text-brandLight transition">الرئيسية</a>
+                    <a href="#about" class="nav-link text-slate-600 hover:text-brandLight transition">من نحن</a>
+                    <a href="#early-signs" class="nav-link text-slate-600 hover:text-brandLight transition">علامات الإدمان</a>
+                    <a href="#services" class="nav-link text-slate-600 hover:text-brandLight transition">برامجنا</a>
+                    <a href="#stats" class="nav-link text-slate-600 hover:text-brandLight transition">الإحصائيات</a>
+                    <a href="#team" class="nav-link text-slate-600 hover:text-brandLight transition">الفريق الطبي</a>
+                    <a href="#stories" class="nav-link text-slate-600 hover:text-brandLight transition">قصص النجاح</a>
+                    <a href="#contact" class="nav-link text-slate-600 hover:text-brandLight transition">تواصل معنا</a>
+                </div>
+                <div class="hidden md:block">
+                    <a href="https://wa.me/201112029202" target="_blank" class="bg-brandAccent text-white px-6 py-2.5 rounded-full font-medium hover:bg-emerald-600 shadow-md shadow-emerald-200 transition-all duration-300 transform hover:-translate-y-0.5">
+                        <i class="fa-brands fa-whatsapp ml-2"></i>واتساب عاجل
+                    </a>
+                </div>
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" class="text-slate-600 hover:text-brandDark focus:outline-none">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-100 px-4 pt-2 pb-4 space-y-2">
+            <a href="#home" class="block py-2 text-slate-700 hover:bg-slate-50 rounded px-3">الرئيسية</a>
+            <a href="#about" class="block py-2 text-slate-700 hover:bg-slate-50 rounded px-3">من نحن</a>
+            <a href="#early-signs" class="block py-2 text-slate-700 hover:bg-slate-50 rounded px-3">علامات الإدمان</a>
+            <a href="#services" class="block py-2 text-slate-700 hover:bg-slate-50 rounded px-3">برامجنا</a>
+            <a href="tel:01112029202" class="block text-center bg-brandAccent text-white py-2.5 rounded-lg mt-4">اتصل بنا فورا</a>
+        </div>
+    </nav>
+
+    <section id="home" class="relative min-h-screen flex items-center pt-20 overflow-hidden bg-slate-900">
+        <div class="absolute inset-0 z-0">
+            <img src="images/hero.jpg" alt="مؤسسة العودة للحياة" class="w-full h-full object-cover object-center opacity-40 scale-105 animate-subtle-zoom">
+            <div class="absolute inset-0 bg-gradient-to-l from-brandDark/90 via-brandDark/70 to-transparent"></div>
+        </div>
+        
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-32 w-full text-white">
+            <div class="max-w-3xl space-y-6 fade-in-up">
+                <span class="inline-block bg-brandAccent/20 text-brandAccent border border-brandAccent/30 px-4 py-1.5 rounded-full text-sm font-semibold">
+                    <i class="fa-solid fa-clock ml-2"></i>تغطية على مدار اليوم 100%
+                </span>
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight">
+                    ابدأ رحلة استعادة حياتك اليوم مع <br><span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-blue-400">مؤسسة العودة للحياة</span>
+                </h1>
+                <p class="text-lg sm:text-xl text-slate-300 font-light leading-relaxed">
+                    مؤسستنا توفر لك ولأسرتك الأمان الكامل والسرية المطلقة، مع فروع مجهزة تغطي جميع أنحاء القاهرة والمحافظات لنصل إليك أينما كنت.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 pt-4">
+                    <a href="tel:01112029202" class="bg-red-600 hover:bg-red-700 text-white text-center px-8 py-4 rounded-xl text-lg font-bold shadow-xl shadow-red-900/40 transition-all duration-300 transform hover:-translate-y-1">
+                        <i class="fa-solid fa-phone-flip ml-2 animate-bounce"></i> اتصل بالطوارئ: 01112029202
+                    </a>
+                    <a href="#booking" class="bg-brandDark border border-slate-700 hover:bg-slate-800 text-white text-center px-8 py-4 rounded-xl text-lg font-medium transition-all duration-300">
+                        طلب استشارة سرية مجانية
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-24 bg-white scroll-reveal">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6">
+                    <h2 class="text-3xl font-bold text-brandDark relative inline-block after:content-[''] after:block after:w-16 after:h-1 after:bg-brandAccent after:mt-2">من نحن؟</h2>
+                    <h3 class="text-xl font-semibold text-slate-700">تأسست مؤسسة العودة للحياة لتكون الجسر الذي يعبر به كل من يبحث عن الأمل نحو الاستقرار النفسي والتعافي التام.</h3>
+                    <p class="text-slate-600 leading-relaxed">
+                        نحن لسنا مجرد مركز تأهيلي، بل منظومة طبية ونفسية متكاملة تهدف إلى صياغة "كتيبة المتعافين من الإدمان". نعمل بروح الفريق لنعيد دمج الفرد في أسرته ومجتمعه كقوة إيجابية ومنتجة، مع حماية تامة للهوية والسرية الطبية.
+                    </p>
+                    <div class="grid grid-cols-2 gap-4 pt-2">
+                        <div class="p-4 bg-slate-50 rounded-xl border border-slate-100">
+                            <h4 class="font-bold text-brandDark text-sm mb-1"><i class="fa-solid fa-location-crosshairs text-brandLight ml-2"></i> فروعنا</h4>
+                            <p class="text-xs text-slate-500">متواجدون بجميع أنحاء القاهرة ومختلف محافظات جمهورية مصر العربية.</p>
+                        </div>
+                        <div class="p-4 bg-slate-50 rounded-xl border border-slate-100">
+                            <h4 class="font-bold text-brandDark text-sm mb-1"><i class="fa-solid fa-user-doctor text-brandAccent ml-2"></i> الفريق المعالج</h4>
+                            <p class="text-xs text-slate-500">أكثر من 20 طبيبًا متخصصًا علاجيًا واستشاريين نفسيين بمتابعة دورية.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative">
+                    <div class="absolute -inset-4 bg-brandLight/10 rounded-2xl transform rotate-3"></div>
+                    <img src="images/about.jpg" alt="المركز من الداخل" class="relative rounded-2xl shadow-xl w-full h-[400px] object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="early-signs" class="py-24 bg-brandBg scroll-reveal">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+                <span class="text-xs font-bold text-brandLight bg-blue-50 px-3 py-1 rounded-md">دليل التوعية الأسرية</span>
+                <h2 class="text-3xl font-bold text-brandDark">علامات الوقوع في الإدمان المبكرة</h2>
+                <p class="text-slate-600">اكتشاف هذه المؤشرات السلوكية والنفسية مبكرًا يمثل الخطوة الأساسية لإنقاذ الشخص والبدء الفوري في العلاج.</p>
+            </div>
+            
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100 text-center">
+                    <div class="w-12 h-12 bg-red-50 text-red-500 rounded-full flex items-center justify-center mx-auto mb-4 text-xl"><i class="fa-solid fa-face-sad-tear"></i></div>
+                    <h3 class="font-bold text-brandDark mb-2">الحزن والاكتئاب</h3>
+                    <p class="text-slate-500 text-xs leading-relaxed">نوبات حزن مفاجئة وفقدان الشغف التام بالأنشطة والاهتمامات اليومية المعتادة.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100 text-center">
+                    <div class="w-12 h-12 bg-orange-50 text-orange-500 rounded-full flex items-center justify-center mx-auto mb-4 text-xl"><i class="fa-solid fa-masks-theater"></i></div>
+                    <h3 class="font-bold text-brandDark mb-2">تقلب المزاج</h3>
+                    <p class="text-slate-500 text-xs leading-relaxed">التحول السريع غير المبرر من الهدوء إلى الغضب الشديد والعصبية المفرطة لأتفه الأسباب.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100 text-center">
+                    <div class="w-12 h-12 bg-amber-50 text-amber-500 rounded-full flex items-center justify-center mx-auto mb-4 text-xl"><i class="fa-solid fa-shirt"></i></div>
+                    <h3 class="font-bold text-brandDark mb-2">إهمال المظهر الخارجي</h3>
+                    <p class="text-slate-500 text-xs leading-relaxed">تراجع واضح في النظافة الشخصية والاهتمام بالهندام والملابس بشكل عام.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100 text-center">
+                    <div class="w-12 h-12 bg-blue-50 text-brandLight rounded-full flex items-center justify-center mx-auto mb-4 text-xl"><i class="fa-solid fa-graduation-cap"></i></div>
+                    <h3 class="font-bold text-brandDark mb-2">إهمال الدراسة والعمل</h3>
+                    <p class="text-slate-500 text-xs leading-relaxed">تدني حاد في المستويات الدراسية، أو الغياب المتكرر والتقصير الشديد في الواجبات الوظيفية.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100 text-center">
+                    <div class="w-12 h-12 bg-emerald-50 text-brandAccent rounded-full flex items-center justify-center mx-auto mb-4 text-xl"><i class="fa-solid fa-comments-dollar"></i></div>
+                    <h3 class="font-bold text-brandDark mb-2">البحث عن المال دائماً</h3>
+                    <p class="text-slate-500 text-xs leading-relaxed">طلب أموال بشكل مستمر ومبالغ فيه دون وجود بنود واضحة أو منطقية للصرف.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100 text-center">
+                    <div class="w-12 h-12 bg-purple-50 text-purple-500 rounded-full flex items-center justify-center mx-auto mb-4 text-xl"><i class="fa-solid fa-user-ninja"></i></div>
+                    <h3 class="font-bold text-brandDark mb-2">كثرة التبريرات والكذب</h3>
+                    <p class="text-slate-500 text-xs leading-relaxed">تأليف قصص وأعذار غير منطقية لتغطية فترات الغياب أو السلوكيات الغامضة.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100 text-center">
+                    <div class="w-12 h-12 bg-rose-50 text-rose-500 rounded-full flex items-center justify-center mx-auto mb-4 text-xl"><i class="fa-solid fa-triangle-exclamation"></i></div>
+                    <h3 class="font-bold text-brandDark mb-2">التصرفات المؤذية</h3>
+                    <p class="text-slate-500 text-xs leading-relaxed">ميل ملحوظ نحو السلوك العدواني، تحطيم الأشياء، أو إيذاء الذات والمحيطين.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100 text-center">
+                    <div class="w-12 h-12 bg-indigo-50 text-indigo-500 rounded-full flex items-center justify-center mx-auto mb-4 text-xl"><i class="fa-solid fa-people-roof"></i></div>
+                    <h3 class="font-bold text-brandDark mb-2">حب العزلة وأصدقاء السوء</h3>
+                    <p class="text-slate-500 text-xs leading-relaxed">الانطواء التام داخل الغرفة، وقطع العلاقات القديمة وظهور رفقاء جدد مجهولين.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100 text-center lg:col-span-2">
+                    <div class="w-12 h-12 bg-sky-50 text-sky-500 rounded-full flex items-center justify-center mx-auto mb-4 text-xl"><i class="fa-solid fa-bed"></i></div>
+                    <h3 class="font-bold text-brandDark mb-2">اضطرابات النوم والنشاط</h3>
+                    <p class="text-slate-500 text-xs leading-relaxed">السهر لساعات طويلة متبوعاً بنوم عميق لـ أيام، أو تذبذب مستويات الطاقة والنشاط الجسدي بشكل حاد.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100 text-center lg:col-span-2">
+                    <div class="w-12 h-12 bg-red-100 text-red-600 rounded-full flex items-center justify-center mx-auto mb-4 text-xl"><i class="fa-solid fa-heart-crack"></i></div>
+                    <h3 class="font-bold text-brandDark mb-2">ظهور أعراض انسحابية</h3>
+                    <p class="text-slate-500 text-xs leading-relaxed">آلام حادة بالجسم، رعشة اليدين، التعرق الغزير، والاضطرابات الهضمية العنيفة عند غياب المادة المعتادة.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="py-24 bg-white scroll-reveal">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+                <h2 class="text-3xl font-bold text-brandDark">البرامج العلاجية والوقائية الموسعة</h2>
+                <p class="text-slate-600">نتبع استراتيجيات طبية ونفسية معتمدة تمتد عبر ثلاث ركائز أساسية لضمان التعافي التام وعدم الانتكاس.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-brandBg p-8 rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 border border-slate-100 group">
+                    <div class="w-14 h-14 bg-blue-50 rounded-xl flex items-center justify-center text-brandLight text-2xl mb-6 group-hover:bg-brandLight group-hover:text-white transition-all duration-300">
+                        <i class="fa-solid fa-shield-virus"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-brandDark mb-3">الوقاية من الانتكاس</h3>
+                    <p class="text-slate-600 leading-relaxed text-sm">
+                        تحت إشراف متخصصين، نقوم بتدريب المتعافي على كيفية حماية نفسه من العودة إلى دائرة الإدمان مرة أخرى، عبر بناء حائط صد نفسي وسلوكي قوي، وفهم المحفزات المباشرة وتجنبها تمامًا لمنع الانتكاسات المستقبلية.
+                    </p>
+                </div>
+                <div class="bg-brandBg p-8 rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 border border-slate-100 group">
+                    <div class="w-14 h-14 bg-emerald-50 rounded-xl flex items-center justify-center text-brandAccent text-2xl mb-6 group-hover:bg-brandAccent group-hover:text-white transition-all duration-300">
+                        <i class="fa-solid fa-handshake-angle"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-brandDark mb-3">علاج الإدمان والدعم النفسي</h3>
+                    <p class="text-slate-600 leading-relaxed text-sm">
+                        برامج طبية مكثفة تبدأ بمرحلة طرد السموم من الجسم (Detox) بدون ألم، بالتوازي مع جلسات العلاج المعرفي السلوكي الفردية لإعادة تأهيل طريقة التفكير وتفريغ الشحنات النفسية السلبية وبناء شخصية متزنة.
+                    </p>
+                </div>
+                <div class="bg-brandBg p-8 rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 border border-slate-100 group">
+                    <div class="w-14 h-14 bg-purple-50 rounded-xl flex items-center justify-center text-purple-500 text-2xl mb-6 group-hover:bg-purple-50 group-hover:text-white transition-all duration-300">
+                        <i class="fa-solid fa-users-viewfinder"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-brandDark mb-3">الدعم الأسري والمجتمعي</h3>
+                    <p class="text-slate-600 leading-relaxed text-sm">
+                        الأسرة هي خط الدفاع الأول؛ لذلك ننظم جلسات إرشادية مخصصة للآباء والأمهات لتعليمهم الآليات العلمية لاحتواء المتعافي بعد الخروج، وتوفير بيئة منزلية إيجابية خالية من الضغوط والشكوك والاشتباكات النفسية.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="stats" class="py-20 bg-brandDark text-white relative overflow-hidden">
+        <div class="absolute inset-0 bg-[linear-gradient(to_right,#ffffff05_1px,transparent_1px),linear-gradient(to_bottom,#ffffff05_1px,transparent_1px)] bg-[size:30px_30px]"></div>
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-5 gap-8 text-center">
+                <div class="space-y-2">
+                    <div class="text-4xl sm:text-5xl font-bold text-brandAccent location-counter" data-target="4323">0</div>
+                    <p class="text-slate-300 text-xs sm:text-sm">حالات تم تعافيها بالكامل</p>
+                </div>
+                <div class="space-y-2">
+                    <div class="text-4xl sm:text-5xl font-bold text-brandAccent location-counter" data-target="98">0</div>
+                    <p class="text-slate-300 text-xs sm:text-sm">نسبة النجاح والرضا %</p>
+                </div>
+                <div class="space-y-2">
+                    <div class="text-4xl sm:text-5xl font-bold text-brandAccent location-counter" data-target="100">0</div>
+                    <p class="text-slate-300 text-xs sm:text-sm">تغطية برامج المتابعة اللاحقة %</p>
+                </div>
+                <div class="space-y-2">
+                    <div class="text-4xl sm:text-5xl font-bold text-brandAccent location-counter" data-target="20">0</div>
+                    <p class="text-slate-300 text-xs sm:text-sm">طبيب متخصص علاجي ونفسي +</p>
+                </div>
+                <div class="space-y-2">
+                    <div class="text-4xl sm:text-5xl font-bold text-brandAccent location-counter" data-target="18">0</div>
+                    <p class="text-slate-300 text-xs sm:text-sm">سنة خبرة مهنية وعلمية +</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="team" class="py-24 bg-white scroll-reveal">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+                <h2 class="text-3xl font-bold text-brandDark">طاقم الخبراء والأطباء بالمؤسسة</h2>
+                <p class="text-slate-600">نخبة من الأطباء المتواجدين على مدار 24 ساعة لخدمتك وتوجيهك بأمان كامل وسرية تامة.</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-brandBg rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition duration-300 group">
+                    <div class="h-80 relative overflow-hidden bg-slate-200">
+                        <img src="images/doctor1.jpg" alt="دكتور استشاري طب نفسي" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    </div>
+                    <div class="p-6 text-center">
+                        <h3 class="text-xl font-bold text-brandDark">د. أحمد عبد الفتاح</h3>
+                        <p class="text-brandLight text-sm font-medium mb-3">كبير استشاريي الطب النفسي وعلاج الإدمان</p>
+                        <p class="text-slate-500 text-xs">إشراف كامل على برامج السموم المعقدة والتشخيص النفسي المزدوج.</p>
+                    </div>
+                </div>
+                <div class="bg-brandBg rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition duration-300 group">
+                    <div class="h-80 relative overflow-hidden bg-slate-200">
+                        <img src="images/doctor2.jpg" alt="أخصائي تعديل سلوك" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    </div>
+                    <div class="p-6 text-center">
+                        <h3 class="text-xl font-bold text-brandDark">أ. يارا المنصوري</h3>
+                        <p class="text-brandLight text-sm font-medium mb-3">أخصائية المعالجة السلوكية المعرفية (CBT)</p>
+                        <p class="text-slate-500 text-xs">مسؤولة عن جلسات تعديل السلوك الفردية ومقاومة الانتكاسات النفسية.</p>
+                    </div>
+                </div>
+                <div class="bg-brandBg rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition duration-300 group">
+                    <div class="h-80 relative overflow-hidden bg-slate-200">
+                        <img src="images/doctor3.jpg" alt="استشاري علاج إدمان" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    </div>
+                    <div class="p-6 text-center">
+                        <h3 class="text-xl font-bold text-brandDark">د. عبد العزيز رامي</h3>
+                        <p class="text-brandLight text-sm font-medium mb-3">مدير برامج الدمج المجتمعي والدعم الأسري</p>
+                        <p class="text-slate-500 text-xs">قيادة مجموعات الدعم وتأهيل أسر المتعافين لمرحلة ما بعد الإقامة العلاجية.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="stories" class="py-24 bg-brandBg scroll-reveal">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+                <h2 class="text-3xl font-bold text-brandDark">أعضاء من كتيبة المتعافين (قصص نجاح)</h2>
+                <p class="text-slate-600">أبطال حقيقيون واجهوا التحدي والانتكاسة وخرجوا لنور الحياة بنجاح وثبات تام.</p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white p-8 rounded-2xl shadow-sm relative border-r-4 border-brandAccent">
+                    <span class="absolute top-4 left-6 text-5xl text-emerald-100 font-serif">“</span>
+                    <p class="text-slate-600 italic leading-relaxed mb-6 text-sm">
+                        "دخلت المؤسسة وأنا فاقد للسيطرة على حياتي تمامًا بسبب الإدمان والاضطراب السلوكي. بفضل برامج الوقاية من الانتكاسة المتقدمة والجلسات المكثفة، تعلمت كيف أواجه المحفزات اليومية وضغوط العمل دون هروب. أنا الآن متعافي تمامًا، وأعيش حياة مستقرة وناجحة بفضل الله ثم طاقم العودة للحياة."
+                    </p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 bg-emerald-50 rounded-full flex items-center justify-center text-brandAccent font-bold text-sm">م ع</div>
+                        <div>
+                            <h4 class="font-bold text-brandDark text-sm">محمود علي</h4>
+                            <p class="text-[11px] text-brandAccent">عضو متعافي - برنامج الدعم والتأهيل السلوكي</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-sm relative border-r-4 border-brandLight">
+                    <span class="absolute top-4 left-6 text-5xl text-blue-100 font-serif">“</span>
+                    <p class="text-slate-600 italic leading-relaxed mb-6 text-sm">
+                        "رحلتي لم تكن سهلة، وعانيت من أعراض انسحابية شديدة قبل أن أصل إلى هنا. نظام الرعاية المتكامل وتواجد الأطباء على مدار الـ 24 ساعة منحني الأمان الحقيقي. مرحلة المتابعة والدمج بعد الخروج ساعدتني على استعادة ثقة عائلتي وبناء بيئة داعمة حميتني من أي انتكاسة."
+                    </p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 bg-blue-50 rounded-full flex items-center justify-center text-brandLight font-bold text-sm">ع م</div>
+                        <div>
+                            <h4 class="font-bold text-brandDark text-sm">علاء محجوب</h4>
+                            <p class="text-[11px] text-brandLight">عضو متعافي - برنامج الدمج المجتمعي والوقاية</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-24 bg-white scroll-reveal">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div id="booking" class="bg-brandBg rounded-3xl shadow-xl overflow-hidden grid lg:grid-cols-12">
+                
+                <div class="p-8 sm:p-12 lg:col-span-7 space-y-6">
+                    <div>
+                        <h2 class="text-2xl sm:text-3xl font-bold text-brandDark">طلب استشارة وسحب سموم سرية</h2>
+                        <p class="text-slate-500 text-sm mt-1">تواصل آمن ومستمر طوال الـ 24 ساعة. بياناتك مشفرة تمامًا.</p>
+                    </div>
+                    <form id="consultationForm" class="space-y-6">
+    <div class="grid sm:grid-cols-2 gap-6">
+        <div>
+            <label class="block text-sm font-semibold text-slate-700 mb-2">الاسم (يمكن استخدام اسم مستعار)</label>
+            <input type="text" id="form-name" required class="w-full px-4 py-3 rounded-xl border border-slate-200 text-right" placeholder="أدخل اسمك هنا">
+        </div>
+        <div>
+            <label class="block text-sm font-semibold text-slate-700 mb-2">رقم الهاتف أو الواتساب المباشر</label>
+            <input type="tel" id="form-phone" required class="w-full px-4 py-3 rounded-xl border border-slate-200 text-left" dir="ltr" placeholder="01xxxxxxxxx">
+        </div>
+    </div>
+    <div>
+        <label class="block text-sm font-semibold text-slate-700 mb-2">نوع الخدمة أو الاستفسار المطلوب</label>
+        <select id="form-service" required class="w-full px-4 py-3 rounded-xl border border-slate-200 text-right">
+            <option value="" disabled selected>اختر الخدمة المطلوبة</option>
+            <option value="علاج الإدمان والتعافي">علاج الإدمان والتعافي</option>
+            <option value="الاستشارات النفسية والسلوكية">الاستشارات النفسية والسلوكية</option>
+            <option value="تأهيل المراهقين والدعم الأسري">تأهيل المراهقين والدعم الأسري</option>
+            <option value="أخرى / استفسار عام">أخرى / استفسار عام</option>
+        </select>
+    </div>
+    <div>
+        <label class="block text-sm font-semibold text-slate-700 mb-2">تفاصيل المشكلة أو الرسالة الحالية (اختياري)</label>
+        <textarea id="form-message" rows="4" class="w-full px-4 py-3 rounded-xl border border-slate-200 text-right" placeholder="اكتب لنا تفاصيل حالتك لمساعدتك بشكل أفضل..."></textarea>
+    </div>
+    <button type="submit" class="w-full bg-emerald-500 text-white py-4 rounded-xl font-bold text-lg hover:bg-emerald-600 transition duration-300 flex items-center justify-center">
+        <i class="fa-solid fa-lock-keyhole ml-2 text-sm"></i> إرسال الطلب بشكل آمن وسري
+    </button>
+</form>
+                </div>
+
+                <div class="bg-slate-900 text-white p-8 sm:p-12 lg:col-span-5 flex flex-col justify-between relative">
+                    <div class="space-y-6 relative z-10">
+                        <div class="bg-red-600/20 border border-red-500/30 p-4 rounded-xl text-center">
+                            <span class="block text-red-500 font-bold tracking-wider text-sm mb-1"><i class="fa-solid fa-triangle-exclamation animate-pulse ml-2"></i>خط الطوارئ الساخن 24 ساعة</span>
+                            <a href="tel:01112029202" class="text-2xl font-black block tracking-widest text-white hover:text-red-400 transition">01112029202</a>
+                        </div>
+                        
+                        <div class="space-y-4 pt-2">
+                            <div class="flex items-start gap-4">
+                                <i class="fa-solid fa-location-dot text-brandAccent text-xl mt-1"></i>
+                                <div>
+                                    <h4 class="font-semibold text-xs text-slate-400">الفروع والنطاق الجغرافي</h4>
+                                    <p class="text-sm text-slate-200 font-medium">فروعنا تغطي كافة أنحاء القاهرة وكافة المحافظات.</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <i class="fa-brands fa-whatsapp text-[#25D366] text-xl mt-1"></i>
+                                <div>
+                                    <h4 class="font-semibold text-xs text-slate-400">شات واتس اب واستشارات فورية</h4>
+                                    <a href="https://wa.me/201112029202" target="_blank" class="text-sm text-brandLight font-bold block hover:underline">01112029202</a>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <i class="fa-solid fa-headset text-brandLight text-xl mt-1"></i>
+                                <div>
+                                    <h4 class="font-semibold text-xs text-slate-400">رقم التواصل والاستعلامات الثاني</h4>
+                                    <p class="text-sm text-slate-200 font-semibold">01146768264</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-6 rounded-xl overflow-hidden h-36 bg-slate-800 border border-slate-700 relative z-10">
+                        <iframe src="https://maps.google.com/maps?q=القاهرة&t=&z=13&ie=UTF8&iwloc=&output=embed" class="w-full h-full opacity-70 border-0" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-slate-950 text-slate-400 pt-16 pb-8 border-t border-slate-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-4 gap-10 mb-12">
+            <div class="space-y-4">
+                <a href="#" class="text-xl font-bold text-white tracking-wider flex items-center gap-2">
+                    <i class="fa-solid text-brandAccent fa-shield-heart"></i>
+                    <span>مؤسسة <span class="text-brandLight">العودة للحياة</span></span>
+                </a>
+                <p class="text-xs text-slate-500 leading-relaxed">
+                    منشأة طبية رائدة لعلاج الإدمان والطب النفسي، نطبق أعلى برامج الوقاية والدعم الفردي والأسري بخبرة تمتد لـ 18 عامًا.
+                </p>
+            </div>
+            <div>
+                <h4 class="text-white font-semibold mb-4 text-sm">أرقام الطوارئ السريعة</h4>
+                <ul class="space-y-2 text-xs font-mono">
+                    <li><a href="tel:01112029202" class="hover:text-white transition"><i class="fa-solid fa-phone ml-2 text-brandAccent"></i>01112029202</a></li>
+                    <li><a href="tel:01146768264" class="hover:text-white transition"><i class="fa-solid fa-phone ml-2 text-brandLight"></i>01146768264</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-white font-semibold mb-4 text-sm">سياسة الأمان</h4>
+                <p class="text-xs text-slate-500 leading-relaxed">
+                    جميع المكالمات والبيانات والزيارات مشفرة وتتم بخصوصية تامة 100% لحماية مستقبل واستقرار المريض وأهله.
+                </p>
+            </div>
+            <div>
+                <h4 class="text-white font-semibold mb-4 text-sm">تابعنا</h4>
+                <div class="flex space-x-reverse space-x-4 text-xl text-slate-500 mb-4">
+                    <a href="https://www.facebook.com/share/18sCMqnRax/" target="_blank" rel="noopener noreferrer" class="hover:text-brandLight transition">
+                        <i class="fa-brands fa-facebook"></i>
+                    </a>
+                    <a href="https://www.instagram.com/turtle.1336696?igsh=MTg2M2w4dnB4M2hhNg==&utm_source=ig_contact_invite" target="_blank" rel="noopener noreferrer" class="hover:text-pink-500 transition">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                </div>
+                <p class="text-xs text-slate-600">جميع الحقوق محفوظة © 2026 لمؤسسة العودة للحياة</p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/201112029202?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A8%D8%B1%D8%A7%D9%85%D9%82%20%D9%85%D8%A4%D8%B3%D8%B3%D8%A9%20%D8%A7%D9%84%D8%B9%D9%88%D8%AF%D8%A9%20%D9%84%D9%84%D9%8A%D8%A7%D9%8A%20%D8%A8%D8%B3%D8%B1%D9%8A%D8%A9" 
+       target="_blank" 
+       rel="noopener noreferrer"
+       class="fixed bottom-6 right-6 bg-[#25D366] text-white w-14 h-14 rounded-full flex items-center justify-center text-3xl shadow-xl hover:bg-[#20ba5a] transition duration-300 z-50 transform hover:scale-110">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <script src="Elbob.js"></script>
+</body>
+</html>
